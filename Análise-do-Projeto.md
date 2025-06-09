@@ -11,21 +11,26 @@
 ㅤ
 
 ㅤ
-***
+
 ㅤ
-## **Problema** 
+# **Problema** 
+
+![cuidado (2)](https://github.com/user-attachments/assets/f87d1b5e-1d48-4515-a6cd-df724af6bbb6) Atualmente, muitas pessoas têm dificuldade em gerenciar suas finanças pessoais de forma eficiente. O problema está relacionado à essa dificuldade em organizar e controlar seus gastos pessoais. . A falta de organização e visibilidade sobre os gastos mensais leva a impasses em controlar orçamentos, surpresas com saldo insuficiente no final do mês, incapacidade de identificar padrões de gastos, dificuldade em planejar economias, estresse financeiro por falta de controle, entre várias outras coisas. Após refletir, acredito que compreendo o problema de forma geral e a importância de uma solução intuitiva, simples e funcional.
 
 
-> ### ![cuidado (2)](https://github.com/user-attachments/assets/f87d1b5e-1d48-4515-a6cd-df724af6bbb6) Atualmente, muitas pessoas têm dificuldade em gerenciar suas finanças pessoais de forma eficiente. O problema está relacionado à essa dificuldade em organizar e controlar seus gastos pessoais. . A falta de organização e visibilidade sobre os gastos mensais leva a impasses em controlar orçamentos, surpresas com saldo insuficiente no final do mês, incapacidade de identificar padrões de gastos, dificuldade em planejar economias, estresse financeiro por falta de controle, entre várias outras coisas. Após refletir, acredito que compreendo o problema de forma geral e a importância de uma solução intuitiva, simples e funcional.
+ㅤ
+
+ㅤ
+
+# **Solução** 
+
+![bem-sucedido (1)](https://github.com/user-attachments/assets/4c1e825f-088a-47ca-98da-6b5c115e26db)  Propor a **criação de um sistema web/mobile de controle de gastos pessoais**, onde o usuário possa registrar suas receitas e despesas, organizar por categorias (como alimentação, transporte, lazer etc.), visualizar gráficos e relatórios mensais e definir metas de economia. O sistema deve ser intuitivo, seguro e acessível a qualquer momento. O sistema ajudará os usuários a terem maior controle sobre suas finanças, possibilitando tomadas de decisão mais informadas e melhor planejamento financeiro.
 
 
-***
-## **Solução** 
+ㅤ
 
-> ### ![bem-sucedido (1)](https://github.com/user-attachments/assets/4c1e825f-088a-47ca-98da-6b5c115e26db)  Propor a **criação de um sistema web/mobile de controle de gastos pessoais**, onde o usuário possa registrar suas receitas e despesas, organizar por categorias (como alimentação, transporte, lazer etc.), visualizar gráficos e relatórios mensais e definir metas de economia. O sistema deve ser intuitivo, seguro e acessível a qualquer momento. O sistema ajudará os usuários a terem maior controle sobre suas finanças, possibilitando tomadas de decisão mais informadas e melhor planejamento financeiro.
-
-
-## **Requisitos**
+ㅤ
+# **Requisitos**
 ID | Tipo | Descrição
 -- | -- | --
 RF01 | Funcional | Permitir o cadastro de usuários.
@@ -46,8 +51,11 @@ RNF06 | Não Funcional | Possuir a regra dos 3 cliques.
 RNF07 | Não Funcional | Estar em conformidade com LGPD.
 
 
----
-## História do Usuário
+ㅤ
+
+ㅤ
+
+# **História do Usuário**
 
 * Como **usuário novo ou existente**, quero **fazer login no sistema usando meu e-mail e senha cadastrados**, para que eu possa **acessar meus dados financeiros com segurança e privacidade, garantindo que somente eu tenha controle sobre minhas informações**.
 
