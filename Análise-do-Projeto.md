@@ -10,6 +10,8 @@
 > * ###  **[4. História do Usuário](#História-do-usuário)**
 > * ###  **[5. Casos de Uso do Negócio](#Casos-de-Uso-do-Negócio)**
 > * ###  **[6. Diagramas de Atividade do Negócio](#Diagramas-de-Atividade-do-Negócio)**
+> * ###  **[7. Diagramas de Classes](#Diagramas-de-Classes)**
+
 ㅤ
 
 ㅤ
@@ -168,3 +170,9 @@ Ordem | Atividade | Descrição
 -- | -- | --
 1 | Calcular Transações | O Indivíduo inicia o processo solicitando ou o sistema automaticamente realiza o cálculo consolidado de todas as transações registradas. Esta atividade envolve a soma das entradas, a soma das saídas e a determinação do balanço financeiro geral (entradas menos saídas) para um período específico ou para o total.
 2 | Analisar Gastos | Após os cálculos das transações, o Indivíduo prossegue para a Análise de Gastos. Esta atividade permite que o usuário visualize e interprete os dados financeiros de forma mais detalhada, geralmente através de relatórios, gráficos (ex: por categoria, por mês) ou resumos que destacam padrões de consumo e áreas de despesa. O objetivo é fornecer insights para o planejamento e controle financeiro.
+
+-----------------
+## **Diagrama de Classes**
+
+
+![Class Diagram0](https://github.com/user-attachments/assets/abd68072-92ba-4ba9-b74e-3d425c8875a1)
