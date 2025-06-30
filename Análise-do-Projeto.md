@@ -10,7 +10,7 @@
 > * ###  **[4. História do Usuário](#História-do-usuário)**
 > * ###  **[5. Casos de Uso do Negócio](#Casos-de-Uso-do-Negócio)**
 > * ###  **[6. Diagramas de Atividade do Negócio](#Diagramas-de-Atividade-do-Negócio)**
-> * ###  **[7. Diagramas de Classes](#Diagramas-de-Classes)**
+> * ###  **[7. Diagrama de Classes](#Diagrama-de-Classes)**
 
 ㅤ
 
