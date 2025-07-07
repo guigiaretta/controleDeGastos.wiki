@@ -174,5 +174,42 @@ Ordem | Atividade | Descrição
 -----------------
 ## **Diagrama de Classes**
 
+![Class Diagram0](https://github.com/user-attachments/assets/96e198c0-afa6-41e0-a5bc-55799e25ebea)
 
-![Class Diagram0](https://github.com/user-attachments/assets/abd68072-92ba-4ba9-b74e-3d425c8875a1)
+### **🔄 Relacionamentos entre as Classes**
+
+#### **_1. Usuario ↔ UsuarioTransacao ↔ Transacao_**
+
+Tipo de relacionamento: `Muitos-para-muitos` 
+
+Descrição:
+> 1. Um Usuario pode realizar várias transações.
+> 1. Uma Transacao pode estar associada a vários usuários (caso de transações conjuntas, por exemplo).
+> 1. A classe UsuarioTransacao serve como ponte entre Usuario e Transacao, armazenando o idUsuario, o idTransacao e a dataInserida.
+
+#### **_2. Transacao → Categoria_**
+Tipo de relacionamento: `Muitos-para-um (1..* → 1)`
+
+Descrição:
+
+> 1. Cada Transacao está vinculada a uma única Categoria.
+> 1. Uma Categoria pode ser utilizada em várias transações.
+> 1. Isso permite organizar as transações por tipo, como "alimentação", "lazer", "salário", etc.
+
+#### **_3. Usuario → Meta_**
+Tipo de relacionamento: `Um-para-muitos (1 → *)`
+
+Descrição:
+
+> 1. Um Usuario pode ter várias metas financeiras.
+> 1. Cada Meta pertence a um único usuário.
+> 1. Representa os objetivos financeiros que o usuário deseja atingir.
+
+#### **_4. Meta → TipoMeta_**
+Tipo de relacionamento: `Muitos-para-um (* → 1)`
+
+Descrição:
+
+> 1. Cada Meta é associada a um TipoMeta, que define suas características gerais (ex: "juntar para viagem", "reserva de emergência").
+> 1. Um TipoMeta pode ser usado em várias metas.
+> 1. TipoMeta define propriedades comuns, como valor mínimo, descrição e se foi concluída.
