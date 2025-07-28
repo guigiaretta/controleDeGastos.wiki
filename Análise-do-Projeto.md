@@ -174,42 +174,116 @@ Ordem | Atividade | Descrição
 -----------------
 ## **Diagrama de Classes**
 
-![Class Diagram0](https://github.com/user-attachments/assets/96e198c0-afa6-41e0-a5bc-55799e25ebea)
+![Class Diagram0](https://github.com/user-attachments/assets/a089bd44-216f-482e-a31d-e45f1be9aba8)
+
+### **📦 Classes e Responsabilidades**
+
+#### **Usuario**
+- Atributos:
+  - `idUsuario`, `nome`, `email`, `dataNascimento`
+- Métodos:
+  - `criarConta()`, `alterarDados()`
+- Responsabilidade:
+  - Representa um usuário do sistema.
+  - Cria e gerencia contas.
+
+#### **Conta**
+- Atributos:
+  - `saldoAtual`, `banco`
+- Métodos:
+  - `atualizar()`, `calcularBalanco()`, `inserirTransacao()`, `alterarTransacao()`, `excluirTransacao()`
+- Responsabilidade:
+  - Armazena e organiza transações financeiras.
+  - Calcula e atualiza o saldo.
+
+#### **Transacao**
+- Atributos:
+  - `idTransacao`, `valor`, `data`, `descricao`, `categoria`, `tipo`
+- Responsabilidade:
+  - Representa uma movimentação financeira (entrada ou saída).
+  - Classificada por categoria e tipo (receita ou despesa).
+
+#### **Categoria**
+- Atributos:
+  - `idCategoria`, `descricao`
+- Métodos:
+  - `adicionarCategoria()`, `alterarCategoria()`, `excluirCategoria()`
+- Responsabilidade:
+  - Agrupa e classifica transações por tipo (ex: alimentação, salário).
+
+
+#### **Meta**
+- Atributos:
+  - `idMeta`, `descricao`, `valorParaGuardar`, `valorGuardado`, `finalizado`, `dataFinal`
+- Métodos:
+  - `acrescentarValor()`, `retirarValor()`, `alterarDataFinal()`, `alterarValorParaGuardar()`, `excluirMeta()`, `adicionarMeta()`
+- Responsabilidade:
+  - Representa um objetivo de economia vinculado à conta.
+
+
+#### **tipoTransacao (_enum_)**
+- Valores:
+  - `RECEITA`, `DESPESA`
+- Responsabilidade:
+  - Define se uma transação é uma entrada ou uma saída de recursos.
 
 ### **🔄 Relacionamentos entre as Classes**
 
-#### **_1. Usuario ↔ UsuarioTransacao ↔ Transacao_**
+#### **_1. Usuário ↔ Conta_**
 
-Tipo de relacionamento: `Muitos-para-muitos` 
+**Tipo de relacionamento:** `Um-para-muitos`  
+**Tipo UML:** `Associação Direcional`
 
-Descrição:
-> 1. Um Usuario pode realizar várias transações.
-> 1. Uma Transacao pode estar associada a vários usuários (caso de transações conjuntas, por exemplo).
-> 1. A classe UsuarioTransacao serve como ponte entre Usuario e Transacao, armazenando o idUsuario, o idTransacao e a dataInserida.
+**Resumo do relacionamento:**
+> - Um `Usuário` pode possuir várias `Conta`(s).
+> - Cada `Conta` pertence a um único `Usuário`.
+> - Representa uma **associação**, com multiplicidade 1 para `Usuario` e * para `Conta`.
 
-#### **_2. Transacao → Categoria_**
-Tipo de relacionamento: `Muitos-para-um (1..* → 1)`
+---
 
-Descrição:
+#### **_2. Conta ↔ Transação_**
 
-> 1. Cada Transacao está vinculada a uma única Categoria.
-> 1. Uma Categoria pode ser utilizada em várias transações.
-> 1. Isso permite organizar as transações por tipo, como "alimentação", "lazer", "salário", etc.
+**Tipo de relacionamento:** `Um-para-muitos`  
+**Tipo UML:** `Agregação`
 
-#### **_3. Usuario → Meta_**
-Tipo de relacionamento: `Um-para-muitos (1 → *)`
+**Resumo do relacionamento:**
+> - Uma `Conta` pode agregar várias `Transacao`(s).
+> - A `Conta` é composta por diversas transações financeiras.
 
-Descrição:
+---
 
-> 1. Um Usuario pode ter várias metas financeiras.
-> 1. Cada Meta pertence a um único usuário.
-> 1. Representa os objetivos financeiros que o usuário deseja atingir.
+#### **_3. Transacao ↔ Categoria_**
 
-#### **_4. Meta → TipoMeta_**
-Tipo de relacionamento: `Muitos-para-um (* → 1)`
+**Tipo de relacionamento:** `Muitos-para-um`  
+**Tipo UML:** `Associação Direcional`
 
-Descrição:
+**Resumo do relacionamento:**
+> - Cada `Transacao` está associada a uma `Categoria`.
+> - Uma `Categoria` pode ser utilizada em várias `Transacao`(s).
+> - Representa uma **agregação**, indicando que uma categoria pode existir sem uma transação.
 
-> 1. Cada Meta é associada a um TipoMeta, que define suas características gerais (ex: "juntar para viagem", "reserva de emergência").
-> 1. Um TipoMeta pode ser usado em várias metas.
-> 1. TipoMeta define propriedades comuns, como valor mínimo, descrição e se foi concluída.
+---
+
+#### **_4. Conta ↔ Meta_**
+
+**Tipo de relacionamento:** `Um-para-muitos (0..*)`  
+**Tipo UML:** `Composição`
+
+**Resumo do relacionamento:**
+> - Uma `Conta` pode conter nenhuma ou várias `Meta`(s).
+> - A `Meta` está diretamente ligada ao ciclo de vida da `Conta`.
+> - Representa uma **associação simples**.
+
+---
+
+#### **_5. Transacao ↔ tipoTransacao_**
+
+**Tipo de relacionamento:** `Enum`  
+**Tipo UML:** `Dependência de Enumeração`
+
+**Resumo do relacionamento:**
+> - A `Transacao` depende do `tipoTransacao`, uma enumeração que define os tipos possíveis: `RECEITA` e `DESPESA`.
+> - Essa enumeração ajuda a definir regras de negócio e classificações das transações.
+> - Representa uma **dependência** de tipo.
+
+---
